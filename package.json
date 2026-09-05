@@ -20,7 +20,7 @@
     "node": ">=6.0.0"
   },
   "dependencies": {
-    "@opendxl/dxl-client": "^0.0.1",
+    "@opendxl/dxl-client": "^0.1.0",
     "@opendxl/dxl-bootstrap": "^0.1.0",
     "inherits": "^2.0.3"
   },
